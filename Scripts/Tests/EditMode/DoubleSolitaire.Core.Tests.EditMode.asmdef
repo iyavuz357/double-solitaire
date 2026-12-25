@@ -1,0 +1,22 @@
+{
+    "name": "DoubleSolitaire.Core.Tests.EditMode",
+    "rootNamespace": "DoubleSolitaire.Core.Tests.EditMode",
+    "references": [
+        "DoubleSolitaire.Core"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ]
+}
